@@ -1,0 +1,420 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 18px 48px;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0 0 4px;
+  font-size: 1.65rem;
+  font-weight: 650;
+  color: #1c1c1a;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  margin: 0;
+  color: #5c5c56;
+  font-size: 0.95rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d9d9d2;
+  border-radius: 6px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+
+.section-title {
+  margin: 0 0 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2a2a27;
+}
+
+/* Error message */
+.error-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: #fdf2f2;
+  border: 1px solid #e7baba;
+  color: #8a2525;
+  padding: 10px 14px;
+  border-radius: 5px;
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+}
+
+/* Form */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 150px;
+}
+
+.field-grow {
+  flex: 1 1 240px;
+}
+
+.field label {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #484843;
+}
+
+.field input,
+.field select,
+.toolbar-controls input,
+.toolbar-controls select {
+  padding: 7px 10px;
+  border: 1px solid #c9c9c1;
+  border-radius: 4px;
+  background: #fff;
+  color: #222220;
+  font-size: 0.93rem;
+}
+
+.field input:focus,
+.field select:focus,
+.toolbar-controls input:focus,
+.toolbar-controls select:focus {
+  outline: 2px solid #2b4c6f33;
+  border-color: #2b4c6f;
+}
+
+.form-error {
+  margin: 0;
+  color: #9e2a2b;
+  font-size: 0.88rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #2b4c6f;
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #233f5c;
+}
+
+.btn-secondary {
+  background: #f3f3ef;
+  color: #33332f;
+  border-color: #c9c9c1;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #e9e9e3;
+}
+
+/* Filter toolbar */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.status-tabs {
+  display: inline-flex;
+  border: 1px solid #c9c9c1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.tab-btn {
+  background: #ffffff;
+  color: #44443f;
+  border: none;
+  border-right: 1px solid #c9c9c1;
+  padding: 6px 13px;
+  font-size: 0.88rem;
+  cursor: pointer;
+}
+
+.tab-btn:last-child {
+  border-right: none;
+}
+
+.tab-btn:hover {
+  background: #f5f5f1;
+}
+
+.tab-btn.active {
+  background: #2b4c6f;
+  color: #ffffff;
+}
+
+.toolbar-controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.toolbar-controls input[type='search'] {
+  width: 200px;
+}
+
+.summary-line {
+  margin: 0 0 12px;
+  font-size: 0.86rem;
+  color: #5f5f59;
+}
+
+/* Task table */
+.table-wrap {
+  overflow-x: auto;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+
+.task-table th {
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #55554f;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border-bottom: 1px solid #d4d4cc;
+  padding: 8px 10px;
+}
+
+.task-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ecece6;
+  vertical-align: top;
+}
+
+.task-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.task-table tbody tr:hover {
+  background: #fafaf7;
+}
+
+.col-check {
+  width: 52px;
+  text-align: center;
+}
+
+.task-table th.col-check {
+  text-align: center;
+}
+
+.col-check input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+  cursor: pointer;
+  accent-color: #2b4c6f;
+}
+
+.col-subject {
+  width: 145px;
+  color: #3f3f3a;
+}
+
+.col-date {
+  width: 145px;
+  white-space: nowrap;
+  color: #3f3f3a;
+}
+
+.col-priority {
+  width: 85px;
+}
+
+.col-actions {
+  width: 105px;
+  white-space: nowrap;
+}
+
+.task-title {
+  font-weight: 500;
+  color: #1f1f1d;
+}
+
+.task-note {
+  font-size: 0.84rem;
+  color: #66665f;
+  margin-top: 2px;
+}
+
+.row-done .task-title,
+.row-done .task-note,
+.row-done .col-subject,
+.row-done .col-date {
+  color: #8a8a82;
+}
+
+.row-done .task-title {
+  text-decoration: line-through;
+}
+
+.text-overdue {
+  color: #9e2a2b;
+}
+
+.overdue-tag {
+  font-size: 0.82rem;
+}
+
+.priority {
+  font-size: 0.86rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.priority-high {
+  color: #a62b2b;
+}
+
+.priority-medium {
+  color: #8f5b00;
+}
+
+.priority-low {
+  color: #4f6b56;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  padding: 2px 6px 2px 0;
+  color: #2b4c6f;
+  font-size: 0.87rem;
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.link-danger {
+  color: #9e2a2b;
+  margin-left: 6px;
+}
+
+.empty-state {
+  padding: 24px 12px;
+  text-align: center;
+  color: #66665f;
+  font-size: 0.94rem;
+  border-top: 1px solid #ecece6;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 640px) {
+  .card {
+    padding: 14px;
+  }
+
+  .toolbar-controls,
+  .toolbar-controls input[type='search'],
+  .toolbar-controls select {
+    width: 100%;
+  }
+
+  .task-table thead {
+    display: none;
+  }
+
+  .task-table tr {
+    display: block;
+    border: 1px solid #e2e2da;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding: 8px 10px;
+  }
+
+  .task-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    border-bottom: none;
+    padding: 3px 0;
+    width: auto;
+    text-align: right;
+  }
+
+  .task-table td::before {
+    content: attr(data-label);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #6a6a62;
+    text-transform: uppercase;
+  }
+
+  .task-table td.col-check,
+  .task-table td.col-actions {
+    text-align: left;
+    justify-content: flex-start;
+  }
+
+  .task-table td.col-check::before,
+  .task-table td.col-actions::before {
+    display: none;
+  }
+
+  .task-table td[data-label='Task'] {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .task-table td[data-label='Task']::before {
+    display: none;
+  }
+}
