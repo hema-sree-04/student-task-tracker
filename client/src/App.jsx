@@ -101,6 +101,9 @@ function App() {
       done,
     };
   }, [tasks]);
+  const completionRate = counts.total
+    ? Math.round((counts.done / counts.total) * 100)
+    : 0;
 
   const filteredTasks = useMemo(() => {
     const term = searchText.trim().toLowerCase();
@@ -141,11 +144,47 @@ function App() {
   return (
     <main className="page">
       <header className="header">
-        <h1>Student Task Tracker</h1>
-        <p className="subtitle">
-          Simple tracker for assignments, lab records, and project deadlines.
-        </p>
+        <div className="brand-mark" aria-hidden="true">📚</div>
+        <div>
+          <p className="header-kicker">YOUR STUDY SPACE</p>
+          <h1>Student Task Tracker</h1>
+          <p className="subtitle">Make room for your best work, one task at a time.</p>
+        </div>
       </header>
+
+      <section className="overview-card" aria-label="Task progress">
+        <div className="overview-top">
+          <div>
+            <p className="overview-kicker">A LITTLE PROGRESS GOES A LONG WAY</p>
+            <h2>{counts.total ? 'You’re finding your rhythm.' : 'Ready when you are.'}</h2>
+          </div>
+          <span className="completion-badge">✨ {completionRate}% complete</span>
+        </div>
+        <div
+          className="progress-track"
+          role="progressbar"
+          aria-label="Tasks completed"
+          aria-valuenow={completionRate}
+          aria-valuemin="0"
+          aria-valuemax="100"
+        >
+          <span style={{ width: `${completionRate}%` }} />
+        </div>
+        <div className="overview-stats">
+          <div className="overview-stat">
+            <span className="overview-stat-icon">🗂️</span>
+            <span><strong>{counts.total}</strong><small>Total tasks</small></span>
+          </div>
+          <div className="overview-stat">
+            <span className="overview-stat-icon">🌱</span>
+            <span><strong>{counts.pending}</strong><small>In progress</small></span>
+          </div>
+          <div className="overview-stat">
+            <span className="overview-stat-icon">✅</span>
+            <span><strong>{counts.done}</strong><small>Completed</small></span>
+          </div>
+        </div>
+      </section>
 
       {error && (
         <div className="error-banner" role="alert">

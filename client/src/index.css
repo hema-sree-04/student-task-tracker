@@ -2,11 +2,30 @@
   box-sizing: border-box;
 }
 
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #23332d;
+  background: #f5f7f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #23332d;
+  --muted: #78847d;
+  --green: #2f7254;
+  --green-dark: #245c43;
+  --green-soft: #e8f2eb;
+  --line: #e5eae5;
+  --paper: #ffffff;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  background-color: #f4f4f1;
-  color: #222220;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 12% 0%, #e8f1e9 0, transparent 34rem),
+    #f5f7f3;
+  color: var(--ink);
   line-height: 1.5;
 }
 
@@ -14,4 +33,13 @@ button,
 input,
 select {
   font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  color: #183a29;
+  background: #c9e6d2;
 }
